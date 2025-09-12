@@ -1,1 +1,1 @@
-1. [Kaggle Dataset](wlu.ca)
+1. Ziya, "EV Charging Grid Optimization Dataset," Kaggle, 2024. [Online]. Available: https://www.kaggle.com/datasets/ziya07/ev-charginggrid-optimization-dataset
