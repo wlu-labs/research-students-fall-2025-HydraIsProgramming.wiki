@@ -14,3 +14,13 @@
 * Results & performance | Successively breaks down many current methods and approaches to this forecasting problem and outlines future scope well.
 * Future scope | Addressing data scarcity, managing inherent stochasticity, improving model interpretability, and establishing standardized benchmarks are crucial for advancing the field and ensuring accurate, reliable forecasts that support the widespread adoption of EVs.
 * Notes/Keywords | Electric vehicle charging;Demand forecasting;Surveys;Probabilistic logic;Predictive models;Charging stations;Demand forecasting;Machine learning;Electric vehicle (EV);charging demand forecasting;probabilistic model;machine learning
+
+
+## Paper 3 DOI: 10.48550/arXiv.2508.16175
+
+* Title: [Planning for future EV charging infrastructure: A city-scale assessment of demand and capacity](https://arxiv.org/abs/2508.16175)
+* Objectives   | Estimate EV Demand on a city wide scale, Assess related carbon emissions, Optimize infrastructure planning city wide
+* Data/Methods | Data of various EV Brands from manufacturers, official records and empirical studies for Chongqing. Bottom Up approach
+* Results & performance | Broke out data by powertrain type, Quantified carbon emissions for same data period (2022-2024), Introduced an optimal historical allocation scheme for Chongqing
+* Future scope | Further Exploration into estimating city wide EV charging demand and its requirements
+* Notes/Keywords | HHO Algorithm, Bottom Up,
