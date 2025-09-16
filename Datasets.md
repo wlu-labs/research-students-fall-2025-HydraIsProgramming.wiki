@@ -5,3 +5,11 @@
 3. [EVI-Pro: Electric Vehicle Infrastructure – Projection Tool | Transportation and Mobility Research | NREL](https://www.nrel.gov/transportation/evi-pro)
 
 4. ACN Dataset: https://ev.caltech.edu/research?utm_source
+
+5. ACN-Sim: https://authors.library.caltech.edu/records/s94ac-pr864?utm_source=chatgpt.com
+
+6. Adaptive Charging Network Research Portal: https://ev.caltech.edu/research?utm_source=chatgpt.com
+
+7. UrbanEV: https://www.nature.com/articles/s41597-025-04874-4
+
+8. Stable.auto: https://stable.auto/tour?hs=1&submissionGuid=989ffe7a-80f3-45ab-85aa-1414acd98e09
