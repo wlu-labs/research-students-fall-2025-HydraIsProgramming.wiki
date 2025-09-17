@@ -13,3 +13,5 @@
 7. UrbanEV: https://www.nature.com/articles/s41597-025-04874-4
 
 8. Stable.auto: https://stable.auto/tour?hs=1&submissionGuid=989ffe7a-80f3-45ab-85aa-1414acd98e09
+
+9.US GOV Datasets: https://afdc.energy.gov/data_download
