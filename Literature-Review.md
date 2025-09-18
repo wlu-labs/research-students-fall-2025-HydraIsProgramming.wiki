@@ -24,3 +24,11 @@
 * Results & performance | Broke out data by powertrain type, Quantified carbon emissions for same data period (2022-2024), Introduced an optimal historical allocation scheme for Chongqing
 * Future scope | Further Exploration into estimating city wide EV charging demand and its requirements
 * Notes/Keywords | HHO Algorithm, Bottom Up,
+
+## Paper 4 DOI: 
+* Title: [The 2030 National Charging Network: Estimating U.S. Light-Duty Demand for Electric Vehicle Charging Infrastructure](https://docs.nrel.gov/docs/fy23osti/85654.pdf)
+* Objectives   | Analyze and examine the charging needs for the state of California through the year 2030
+* Data/Methods | Data is from surveys and public charger counts as well as projection from software's in the EVI-X suite of tools.
+* Results & performance | Provides a road map for a major EV hub such as California to handle the increase of EV demand in the next 5 years and what will need to be done in that time to be successful and not fall behind.
+* Future scope | Mostly discusses the extreme need for more chargers as well as the need for standardization from car manufactures and legislation in the EV field 
+* Notes/Keywords | 
