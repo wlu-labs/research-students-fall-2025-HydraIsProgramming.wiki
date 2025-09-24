@@ -15,3 +15,7 @@
 8. Stable.auto: https://stable.auto/tour?hs=1&submissionGuid=989ffe7a-80f3-45ab-85aa-1414acd98e09
 
 9. US GOV Datasets: https://afdc.energy.gov/data_download
+
+
+Ontario Based Data For Custom Dataset:
+1. [New Canadian Vehicle Registration by Quarter](https://www150.statcan.gc.ca/t1/tbl1/en/cv.action?pid=2010002501)
