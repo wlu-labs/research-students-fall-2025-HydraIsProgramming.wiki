@@ -19,3 +19,5 @@
 
 Ontario Based Data For Custom Dataset:
 1. [New Canadian Vehicle Registration by Quarter](https://www150.statcan.gc.ca/t1/tbl1/en/cv.action?pid=2010002501)
+
+2. [2017-2023 Ontario Active Electric Vehicle Registration](https://www150.statcan.gc.ca/t1/tbl1/en/cv.action?pid=2310030801)
