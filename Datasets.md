@@ -23,3 +23,5 @@ Ontario Based Data For Custom Dataset:
 2. [2017-2023 Ontario Active Electric Vehicle Registration](https://www150.statcan.gc.ca/t1/tbl1/en/cv.action?pid=2310030801)
 
 3. [Ontario Buildings Database](https://www150.statcan.gc.ca/n1/pub/34-26-0001/342600012018001-eng.htm?utm_source=chatgpt.com)
+
+4. [EV in Ontario](https://open.canada.ca/data/en/dataset/b5696d0c-4b7a-4c64-b546-cad4117a1774?utm_source=chatgpt.com)
