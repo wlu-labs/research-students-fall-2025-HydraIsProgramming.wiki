@@ -26,7 +26,7 @@ Ontario Based Data For Custom Dataset:
 
 4. [EV in Ontario](https://open.canada.ca/data/en/dataset/b5696d0c-4b7a-4c64-b546-cad4117a1774?utm_source=chatgpt.com)
 
-
+5. [EV in Ontario by FSA](https://data.ontario.ca/dataset/electric-vehicles-in-ontario-by-forward-sortation-area/resource/0fd6cb0a-18e0-4297-9a70-1aa87b6fbb11)
 
 
 Understanding the Postgres Data:
