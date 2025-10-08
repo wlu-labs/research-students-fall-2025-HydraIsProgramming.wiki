@@ -1,0 +1,8 @@
+1. 25 The Esplanade, https://condos.ca/toronto/the-esplanade-25-the-esplanade
+2. WaterWorks Condos, https://condos.ca/toronto/waterworks-toronto-505-richmond-st-w
+3. The Residences at The Well, https://condos.ca/toronto/the-well-455-480-front-st-w-455-wellington-st-w
+4. One Bloor West, https://condos.ca/toronto/the-one-residences-1-bloor-st-w
+5. Leaside Towers, https://rentals.ca/east-york/leaside-towers , https://www.apartments.com/leaside-towers-toronto-on/nlh9bep/
+6. Massey Tower, https://condos.ca/toronto/massey-tower-condo-197-yonge-st
+7. The Park Mansion, https://condos.ca/mississauga/park-mansion-45-kingsbridge-garden-cir
+8. Imperial Plaza, https://condos.ca/toronto/imperial-plaza-111-st-clair-ave-w
