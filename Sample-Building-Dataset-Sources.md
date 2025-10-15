@@ -6,3 +6,7 @@
 6. Massey Tower, https://condos.ca/toronto/massey-tower-condo-197-yonge-st
 7. The Park Mansion, https://condos.ca/mississauga/park-mansion-45-kingsbridge-garden-cir
 8. Imperial Plaza, https://condos.ca/toronto/imperial-plaza-111-st-clair-ave-w
+16. Expo II, https://condos.ca/vaughan/expo-ii-2910-hwy-7
+17. 100 Garment St Tower 1, https://condoculture.ca/buildings/100-Garment
+18. 104 Garment St Tower 2, https://www.zehrgroup.ca/projects/garment-street-condos
+19. 108 Garment St Tower 3, https://strata.ca/kitchener/100-garment-st-garment-street-condos
