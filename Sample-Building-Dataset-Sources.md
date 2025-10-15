@@ -11,3 +11,4 @@
 18. 104 Garment St Tower 2, https://www.zehrgroup.ca/projects/garment-street-condos
 19. 108 Garment St Tower 3, https://strata.ca/kitchener/100-garment-st-garment-street-condos
 20. DTK Condos, https://www.srmarchitects.ca/projects/dtk-condos#:~:text=DTK%20Condos%20%2D%20Projects%20%7C%20SRM%20Architects,1/4
+21. The Millway, https://www.apartments.com/the-millway-vaughan-on/ee8j7gn/
