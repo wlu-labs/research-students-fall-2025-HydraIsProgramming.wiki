@@ -12,3 +12,7 @@
 19. 108 Garment St Tower 3, https://strata.ca/kitchener/100-garment-st-garment-street-condos
 20. DTK Condos, https://www.srmarchitects.ca/projects/dtk-condos#:~:text=DTK%20Condos%20%2D%20Projects%20%7C%20SRM%20Architects,1/4
 21. The Millway, https://www.apartments.com/the-millway-vaughan-on/ee8j7gn/
+22. 2221 Young St, https://condos.ca/toronto/2221-yonge-condos-2221-yonge-st
+23. YC Condos, https://condos.ca/toronto/yc-condos-yonge-and-college-7-grenville-st
+24. Kiwi, https://condos.ca/hamilton-city/kiwi-condos-212-king-william-st
+25. Phoenix, https://condos.ca/mississauga/phoenix-condos-550-webb-dr
