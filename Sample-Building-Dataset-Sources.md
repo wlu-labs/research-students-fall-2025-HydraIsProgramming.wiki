@@ -16,3 +16,10 @@
 23. YC Condos, https://condos.ca/toronto/yc-condos-yonge-and-college-7-grenville-st
 24. Kiwi, https://condos.ca/hamilton-city/kiwi-condos-212-king-william-st
 25. Phoenix, https://condos.ca/mississauga/phoenix-condos-550-webb-dr
+26. Onyx, https://condos.ca/mississauga/onyx-223-webb-dr
+27. Ovation, https://condos.ca/mississauga/ovation-3880-duke-of-york-blvd
+28. Ovation II, https://condos.ca/mississauga/ovation-2-3888-duke-of-york-blvd
+29. Ambleside One, https://condos.ca/ottawa/ambleside-one-1081-1119-ambleside-dr
+30. Ambleside Two, https://condos.ca/ottawa/ambleside-two-1171-ambleside-dr
+31. Ambleside III, https://condos.ca/ottawa/ambleside-iii-1100-ambleside-dr
+32. 90 George St, https://www.condodork.com/en/ottawa/90-george-st
