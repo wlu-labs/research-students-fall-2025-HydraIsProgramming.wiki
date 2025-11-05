@@ -71,4 +71,7 @@ Example: Use cum_ev_total_alloc, ev_per_unit_proxy, and avg_units_per_bldg as pr
 l2_ports_needed and dcfc_ports_needed are good target variables if you want supervised training.
 
 
+Toronto Apartment Dataset
+https://open.toronto.ca/dataset/apartment-building-registration/
+
 
