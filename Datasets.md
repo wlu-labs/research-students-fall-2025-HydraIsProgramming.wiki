@@ -74,4 +74,6 @@ l2_ports_needed and dcfc_ports_needed are good target variables if you want supe
 Toronto Apartment Dataset
 https://open.toronto.ca/dataset/apartment-building-registration/
 
+EV Adoption Forecasting Data:
+https://www150.statcan.gc.ca/t1/tbl1/en/cv.action?pid=2010002501
 
