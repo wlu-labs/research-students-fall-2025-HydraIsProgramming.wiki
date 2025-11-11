@@ -32,3 +32,7 @@
 * Results & performance | Provides a road map for a major EV hub such as California to handle the increase of EV demand in the next 5 years and what will need to be done in that time to be successful and not fall behind.
 * Future scope | Mostly discusses the extreme need for more chargers as well as the need for standardization from car manufactures and legislation in the EV field 
 * Notes/Keywords | 
+
+## Paper 5 DOI:
+* Title: [IESO Demand & Conservation Planning Technical Paper: Electric Vehicles](https://www.ieso.ca/-/media/Files/IESO/Document-Library/planning-forecasts/demand-research/Demand-Conservation-Planning-Technical-Paper-Electric-Vehicles-202507.pdf)
+* Objective: | Scenario Analysis of Electricity Energy and Peak Demands from Electric Vehicle Adoption and Charging
