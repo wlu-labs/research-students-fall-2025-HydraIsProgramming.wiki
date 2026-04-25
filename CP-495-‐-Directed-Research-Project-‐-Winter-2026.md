@@ -5,3 +5,5 @@ February 18 to February 25 - Research on Reinforcement learning, PPO and SAC for
 February 26 to March 4 - Cleaned up the code that was already written and reduced the training time to train the ARM model for PPO and SAC training. 
 March 5 to March 18 - Read up on a new report that was done in 2021 that was provided to me which then I started to implement into our project that we have. I added a physics model and new aspects to the ARM model to train in a more realistic manner. 
 March 19 to March 25 - Running into some road blocks which I sat down with the other member to discuss and clear up. We talked about implementing a muscle system to the model after the main model is done which is being worked on side by side. 
+
+Link to project - https://github.com/HydraIsProgramming/ARM-Model
